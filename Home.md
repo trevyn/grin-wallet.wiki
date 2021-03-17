@@ -1,6 +1,8 @@
 ```
 cargo clippy 2>&1 | grep "clippy/master/index.html#" | sed 's/^ *//; s/help.*#//' | sort | uniq -c
 
+https://rust-lang.github.io/rust-clippy/master/index.html#
+
    5 = bind_instead_of_map
    1 = bool_comparison
    9 = clone_on_copy
